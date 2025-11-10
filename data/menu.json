@@ -1,0 +1,66 @@
+[
+  {
+    "nameRo": "Pizza Margherita",
+    "nameEn": "Margherita Pizza",
+    "price": 100,
+    "descriptionRo": "Roșii, mozzarella, busuioc",
+    "descriptionEn": "Tomato, mozzarella, basil",
+    "image": "pizza-margherita.jpg"
+  },
+  {
+    "nameRo": "Pizza Quattro Formaggi",
+    "nameEn": "Four Cheese Pizza",
+    "price": 120,
+    "descriptionRo": "Mozzarella, gorgonzola, parmezan, brânză de capră",
+    "descriptionEn": "Mozzarella, gorgonzola, parmesan, goat cheese",
+    "image": "pizza-quattro.jpg"
+  },
+  {
+    "nameRo": "Pizza Pepperoni",
+    "nameEn": "Pepperoni Pizza",
+    "price": 110,
+    "descriptionRo": "Mozzarella, salam pepperoni",
+    "descriptionEn": "Mozzarella, pepperoni sausage",
+    "image": "pizza-pepperoni.jpg"
+  },
+  {
+    "nameRo": "Salată Caesar",
+    "nameEn": "Caesar Salad",
+    "price": 75,
+    "descriptionRo": "Salată, pui, parmezan, sos Caesar",
+    "descriptionEn": "Lettuce, chicken, parmesan, Caesar dressing",
+    "image": "caesar-salad.jpg"
+  },
+  {
+    "nameRo": "Pizza Hawaii",
+    "nameEn": "Hawaiian Pizza",
+    "price": 115,
+    "descriptionRo": "Roșii, mozzarella, șuncă, ananas",
+    "descriptionEn": "Tomato, mozzarella, ham, pineapple",
+    "image": "pizza-hawaii.jpg"
+  },
+  {
+    "nameRo": "Pizza Vegetariana",
+    "nameEn": "Vegetarian Pizza",
+    "price": 105,
+    "descriptionRo": "Roșii, mozzarella, legume proaspete",
+    "descriptionEn": "Tomato, mozzarella, fresh vegetables",
+    "image": "pizza-vegetariana.jpg"
+  },
+  {
+    "nameRo": "Pizza Diavola",
+    "nameEn": "Diavola Pizza",
+    "price": 120,
+    "descriptionRo": "Mozzarella, salam picant, ardei iute",
+    "descriptionEn": "Mozzarella, spicy salami, chili pepper",
+    "image": "pizza-diavola.jpg"
+  },
+  {
+    "nameRo": "Salată Greek",
+    "nameEn": "Greek Salad",
+    "price": 80,
+    "descriptionRo": "Roșii, castraveți, brânză feta, măsline",
+    "descriptionEn": "Tomatoes, cucumbers, feta cheese, olives",
+    "image": "salata-greek.jpg"
+  }
+]

@@ -1,0 +1,88 @@
+[
+  {
+    "id": 101,
+    "client": "Ion Popescu",
+    "total": 310,
+    "statusRo": "În livrare",
+    "statusEn": "In delivery",
+    "items": [
+      { "name": "Pizza Margherita", "nameRo": "Pizza Margherita", "nameEn": "Margherita Pizza", "quantity": 2, "price": 100, "image": "pizza-margherita.jpg" },
+      { "name": "Pizza Pepperoni", "nameRo": "Pizza Pepperoni", "nameEn": "Pepperoni Pizza", "quantity": 1, "price": 110, "image": "pizza-pepperoni.jpg" }
+    ]
+  },
+  {
+    "id": 102,
+    "client": "Maria Ionescu",
+    "total": 120,
+    "statusRo": "Pregătire",
+    "statusEn": "Preparing",
+    "items": [
+      { "name": "Pizza Quattro Formaggi", "nameRo": "Pizza Quattro Formaggi", "nameEn": "Four Cheese Pizza", "quantity": 1, "price": 120, "image": "pizza-quattro.jpg" }
+    ]
+  },
+  {
+    "id": 103,
+    "client": "Andrei Vasilescu",
+    "total": 185,
+    "statusRo": "Finalizată",
+    "statusEn": "Completed",
+    "items": [
+      { "name": "Pizza Pepperoni", "nameRo": "Pizza Pepperoni", "nameEn": "Pepperoni Pizza", "quantity": 1, "price": 110, "image": "pizza-pepperoni.jpg" },
+      { "name": "Salată Caesar", "nameRo": "Salată Caesar", "nameEn": "Caesar Salad", "quantity": 1, "price": 75, "image": "caesar-salad.jpg" }
+    ]
+  },
+  {
+    "id": 104,
+    "client": "Elena Dinu",
+    "total": 220,
+    "statusRo": "Preluată",
+    "statusEn": "Picked up",
+    "items": [
+      { "name": "Pizza Margherita", "nameRo": "Pizza Margherita", "nameEn": "Margherita Pizza", "quantity": 1, "price": 100, "image": "pizza-margherita.jpg" },
+      { "name": "Pizza Quattro Formaggi", "nameRo": "Pizza Quattro Formaggi", "nameEn": "Four Cheese Pizza", "quantity": 1, "price": 120, "image": "pizza-quattro.jpg" }
+    ]
+  },
+  {
+    "id": 105,
+    "client": "Alexandru Iancu",
+    "total": 220,
+    "statusRo": "În livrare",
+    "statusEn": "In delivery",
+    "items": [
+      { "name": "Pizza Pepperoni", "nameRo": "Pizza Pepperoni", "nameEn": "Pepperoni Pizza", "quantity": 2, "price": 110, "image": "pizza-pepperoni.jpg" }
+    ]
+  },
+  {
+    "id": 106,
+    "client": "Cristina Popa",
+    "total": 220,
+    "statusRo": "Pregătire",
+    "statusEn": "Preparing",
+    "items": [
+      { "name": "Pizza Margherita", "nameRo": "Pizza Margherita", "nameEn": "Margherita Pizza", "quantity": 1, "price": 100, "image": "pizza-margherita.jpg" },
+      { "name": "Pizza Quattro Formaggi", "nameRo": "Pizza Quattro Formaggi", "nameEn": "Four Cheese Pizza", "quantity": 1, "price": 120, "image": "pizza-quattro.jpg" }
+    ]
+  },
+  {
+    "id": 107,
+    "client": "Mihai Radu",
+    "total": 315,
+    "statusRo": "Finalizată",
+    "statusEn": "Completed",
+    "items": [
+      { "name": "Pizza Quattro Formaggi", "nameRo": "Pizza Quattro Formaggi", "nameEn": "Four Cheese Pizza", "quantity": 2, "price": 120, "image": "pizza-quattro.jpg" },
+      { "name": "Salată Caesar", "nameRo": "Salată Caesar", "nameEn": "Caesar Salad", "quantity": 1, "price": 75, "image": "caesar-salad.jpg" }
+    ]
+  },
+  {
+    "id": 108,
+    "client": "Ioana Marinescu",
+    "total": 175,
+    "statusRo": "Preluată",
+    "statusEn": "Picked up",
+    "items": [
+      { "name": "Pizza Margherita", "nameRo": "Pizza Margherita", "nameEn": "Margherita Pizza", "quantity": 1, "price": 100, "image": "pizza-margherita.jpg" },
+      { "name": "Salată Caesar", "nameRo": "Salată Caesar", "nameEn": "Caesar Salad", "quantity": 1, "price": 75, "image": "caesar-salad.jpg" }
+    ]
+  }
+]

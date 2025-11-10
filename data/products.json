@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nameRo": "Pizza Margherita",
+    "nameEn": "Margherita Pizza",
+    "price": 100,
+    "descriptionRo": "Roșii, mozzarella, busuioc",
+    "descriptionEn": "Tomato, mozzarella, basil",
+    "image": "pizza-margherita.jpg"
+  },
+  {
+    "id": 2,
+    "nameRo": "Pizza Quattro Formaggi",
+    "nameEn": "Four Cheese Pizza",
+    "price": 120,
+    "descriptionRo": "Mozzarella, gorgonzola, parmezan, brânză de capră",
+    "descriptionEn": "Mozzarella, gorgonzola, parmesan, goat cheese",
+    "image": "pizza-quattro.jpg"
+  },
+  {
+    "id": 3,
+    "nameRo": "Pizza Pepperoni",
+    "nameEn": "Pepperoni Pizza",
+    "price": 110,
+    "descriptionRo": "Mozzarella, salam pepperoni",
+    "descriptionEn": "Mozzarella, pepperoni sausage",
+    "image": "pizza-pepperoni.jpg"
+  },
+  {
+    "id": 4,
+    "nameRo": "Salată Caesar",
+    "nameEn": "Caesar Salad",
+    "price": 75,
+    "descriptionRo": "Salată, pui, parmezan, sos Caesar",
+    "descriptionEn": "Lettuce, chicken, parmesan, Caesar dressing",
+    "image": "caesar-salad.jpg"
+  },
+  {
+    "id": 5,
+    "nameRo": "Pizza Funghi",
+    "nameEn": "Mushroom Pizza",
+    "price": 115,
+    "descriptionRo": "Ciuperci, mozzarella, sos de roșii",
+    "descriptionEn": "Mushrooms, mozzarella, tomato sauce",
+    "image": "pizza-funghi.jpg"
+  },
+  {
+    "id": 6,
+    "nameRo": "Pizza Hawaii",
+    "nameEn": "Hawaiian Pizza",
+    "price": 125,
+    "descriptionRo": "Mozzarella, șuncă, ananas",
+    "descriptionEn": "Mozzarella, ham, pineapple",
+    "image": "pizza-hawaii.jpg"
+  },
+  {
+    "id": 7,
+    "nameRo": "Salată Grecească",
+    "nameEn": "Greek Salad",
+    "price": 80,
+    "descriptionRo": "Roșii, castraveți, brânză feta, măsline",
+    "descriptionEn": "Tomatoes, cucumbers, feta cheese, olives",
+    "image": "salad-greek.jpg"
+  },
+  {
+    "id": 8,
+    "nameRo": "Pizza Diavola",
+    "nameEn": "Diavola Pizza",
+    "price": 130,
+    "descriptionRo": "Mozzarella, salam picant, roșii",
+    "descriptionEn": "Mozzarella, spicy salami, tomatoes",
+    "image": "pizza-diavola.jpg"
+  }
+]
